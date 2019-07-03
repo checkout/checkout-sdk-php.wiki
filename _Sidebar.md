@@ -8,5 +8,6 @@
   * [Capture](https://github.com/checkout/checkout-sdk-php/wiki/2.-Payments#capture)
   * [Void](https://github.com/checkout/checkout-sdk-php/wiki/2.-Payments#void)
   * [Refund](https://github.com/checkout/checkout-sdk-php/wiki/2.-Payments#refund)
+  * [Payouts](https://github.com/checkout/checkout-sdk-php/wiki/3.-Alternative-Payments)
 * [Webhook management](https://github.com/checkout/checkout-sdk-php/wiki/4.-Webhooks)
 * [Events](https://github.com/checkout/checkout-sdk-php/wiki/5.-Events)
